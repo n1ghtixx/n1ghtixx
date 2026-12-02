@@ -1,16 +1,16 @@
-## Hi there 👋
+# n1ghtixx — версия 0.2.0
 
-<!--
-**n1ghtixx/n1ghtixx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Стартовый Android-проект на Kotlin и Jetpack Compose.
 
-Here are some ideas to get you started:
+## Что уже есть
+- Тёмный чёрно-фиолетовый интерфейс.
+- Черновой экран расписания с первыми шестью известными уроками понедельника.
+- Экран заметок (пока без постоянного хранения).
+- Экран-заготовка n1ghtixx AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Чего пока нет
+Полная неделя, редактирование расписания, сохранение заметок после перезапуска, обратный отсчёт, настраиваемые Android-виджеты и настоящая локальная AI-модель ещё не реализованы. Это стартовая основа, а не готовый релиз.
+
+## Сборка APK через GitHub
+Репозиторий → Actions → Android APK → Run workflow. После успешной сборки скачай artifact `n1ghtixx-debug-apk`.
+Требуется JDK 17 и Android SDK 35. Сборка в этой версии ещё не проверялась на устройстве.
